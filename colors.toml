@@ -1,0 +1,81 @@
+# The Manhattan Project (`the-manhattan-project`) — A Watchmen Theme
+# Omarchy 4.6+ Dark Theme Palette (OLED-First High Contrast)
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+#
+# Core Palette:
+#   Canvas / Surfaces: CarbonOLED Black (#050507), True OLED Black (#000000),
+#                      Panel Shadow (#0d0e12), Raised Drafting Slate (#161a24)
+#   Typography / Ink:  Crisp Off-White (#e6ebf0), Bright Ink (#f4f8fc), Muted Slate (#7c8594)
+#   Primary Accent:    Dr. Manhattan Blue (#00bfff / #29d3ff)
+#   Secondary Accent:  Watchmen Yellow (#ffe600 / #f5d000)
+#   Sparse Accent:     Comedian Blood Red (#c8102e / #e01a22) — alerts, errors & urgent marks
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#00bfff"
+accent_secondary = "#ffe600"
+icon_mark = "#00bfff"
+cursor = "#00bfff"
+selection = "#102838"
+selection_background = "#102838"
+selection_foreground = "#f4f8fc"
+muted = "#7c8594"
+
+# Boot Splash & Login Accents
+splash_accent = "#00bfff"
+splash_foreground = "#e6ebf0"
+
+# Backgrounds (True OLED Black & CarbonOLED Panel Shadow)
+background = "#050507"
+dark_surface = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#0d0e12"
+
+# Foregrounds (Crisp Off-White — 16.9:1 WCAG AAA on #050507)
+foreground = "#e6ebf0"
+dark_foreground = "#7c8594"
+light_foreground = "#eef3f8"
+bright_foreground = "#f4f8fc"
+
+# Hyprland & Shell Active/Inactive Borders
+# Active: Dr. Manhattan Blue -> Watchmen Yellow (45deg)
+# Inactive: Subtle Obsidian Drafting Slate
+hyprland_active_border = "rgba(00bfffee) rgba(ffe600ee) 45deg"
+hyprland_inactive_border = "rgba(1b202bcc)"
+
+# Semantic Colors (OLED High-Contrast Spectrum — verified on #050507)
+red = "#e01a22"
+green = "#34d399"
+yellow = "#ffe600"
+orange = "#f5d000"
+blue = "#00bfff"
+magenta = "#a855f7"
+cyan = "#29d3ff"
+brown = "#b8864b"
+
+bright_red = "#ff4550"
+bright_green = "#5eead4"
+bright_yellow = "#fff04d"
+bright_blue = "#29d3ff"
+bright_magenta = "#c084fc"
+bright_cyan = "#6be4ff"
+
+# Standard 16-Color ANSI Palette (The Manhattan Project Specification)
+color0 = "#050507"
+color1 = "#e01a22"
+color2 = "#34d399"
+color3 = "#ffe600"
+color4 = "#00bfff"
+color5 = "#a855f7"
+color6 = "#29d3ff"
+color7 = "#e6ebf0"
+color8 = "#1a1f2b"
+color9 = "#ff4550"
+color10 = "#5eead4"
+color11 = "#fff04d"
+color12 = "#29d3ff"
+color13 = "#c084fc"
+color14 = "#6be4ff"
+color15 = "#f4f8fc"

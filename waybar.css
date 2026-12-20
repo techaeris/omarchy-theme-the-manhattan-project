@@ -1,0 +1,15 @@
+/* The Manhattan Project — CarbonOLED Watchmen Waybar Palette */
+@define-color background #050507;
+@define-color surface #0d0e12;
+@define-color raised #161a24;
+@define-color selection #102838;
+@define-color foreground #e6ebf0;
+@define-color bright_foreground #f4f8fc;
+@define-color accent #00bfff;
+@define-color accent_bright #29d3ff;
+@define-color accent_secondary #ffe600;
+@define-color watchmen_gold #f5d000;
+@define-color comedian_red #c8102e;
+@define-color critical #e01a22;
+@define-color muted #7c8594;
+@define-color border #1e2430;

@@ -1,0 +1,53 @@
+/* The Manhattan Project — GTK 3 & GTK 4 CarbonOLED Watchmen Palette */
+@define-color background #050507;
+@define-color oled_black #000000;
+@define-color panel_shadow #0d0e12;
+@define-color raised_surface #161a24;
+@define-color selection_blue #102838;
+@define-color foreground #e6ebf0;
+@define-color bright_foreground #f4f8fc;
+@define-color muted_slate #7c8594;
+@define-color manhattan_blue #00bfff;
+@define-color manhattan_bright #29d3ff;
+@define-color watchmen_yellow #ffe600;
+@define-color watchmen_gold #f5d000;
+@define-color comedian_red #c8102e;
+@define-color comedian_bright #e01a22;
+@define-color atomic_green #34d399;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @oled_black;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @panel_shadow;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@manhattan_blue, 0.42);
+@define-color card_bg_color @panel_shadow;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @panel_shadow;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @manhattan_blue;
+@define-color accent_fg_color @oled_black;
+@define-color accent_color @manhattan_blue;
+@define-color destructive_bg_color @comedian_red;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @atomic_green;
+@define-color success_fg_color @oled_black;
+@define-color warning_bg_color @watchmen_yellow;
+@define-color warning_fg_color @oled_black;
+@define-color error_bg_color @comedian_bright;
+@define-color error_fg_color @bright_foreground;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_blue;
+@define-color theme_selected_fg_color @watchmen_yellow;
+@define-color insensitive_fg_color @muted_slate;
+@define-color borders alpha(@manhattan_blue, 0.28);

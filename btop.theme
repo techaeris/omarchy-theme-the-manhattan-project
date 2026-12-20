@@ -1,0 +1,98 @@
+# The Manhattan Project — btop Theme (CarbonOLED Watchmen)
+# CarbonOLED Black (#050507), Panel Shadow (#0d0e12), Dr. Manhattan Blue (#00bfff / #29d3ff),
+# Watchmen Yellow (#ffe600 / #f5d000), Sparse Comedian Blood Red (#c8102e / #e01a22),
+# Crisp Off-White (#e6ebf0), Muted Slate (#7c8594).
+
+# Main background
+theme[main_bg]="#050507"
+
+# Main text color
+theme[main_fg]="#e6ebf0"
+
+# Title color for boxes
+theme[title]="#00bfff"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#ffe600"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#102838"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#ffe600"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7c8594"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#f4f8fc"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0d0e12"
+
+# Misc colors for processes box
+theme[proc_misc]="#29d3ff"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#00bfff"
+theme[mem_box]="#ffe600"
+theme[net_box]="#29d3ff"
+theme[proc_box]="#7c8594"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1e2430"
+
+# Temperature graph color (Dr. Manhattan Blue -> Watchmen Yellow -> Comedian Blood Red)
+theme[temp_start]="#00bfff"
+theme[temp_mid]="#ffe600"
+theme[temp_end]="#e01a22"
+
+# CPU graph colors (Dr. Manhattan Blue -> Bright Blue -> Watchmen Yellow)
+theme[cpu_start]="#00bfff"
+theme[cpu_mid]="#29d3ff"
+theme[cpu_end]="#ffe600"
+
+# Mem/Disk free meter (Deep Blue -> Dr. Manhattan Blue -> Phosphor Mint)
+theme[free_start]="#0088cc"
+theme[free_mid]="#00bfff"
+theme[free_end]="#34d399"
+
+# Mem/Disk cached meter (Noir Violet -> Dr. Manhattan Blue -> Bright Cyan)
+theme[cached_start]="#a855f7"
+theme[cached_mid]="#00bfff"
+theme[cached_end]="#6be4ff"
+
+# Mem/Disk available meter (Dr. Manhattan Blue -> Watchmen Gold -> Watchmen Yellow)
+theme[available_start]="#00bfff"
+theme[available_mid]="#f5d000"
+theme[available_end]="#ffe600"
+
+# Mem/Disk used meter (Watchmen Gold -> Watchmen Yellow -> Comedian Blood Red)
+theme[used_start]="#f5d000"
+theme[used_mid]="#ffe600"
+theme[used_end]="#c8102e"
+
+# Download graph colors (Dr. Manhattan Blue -> Bright Blue -> Bright Cyan)
+theme[download_start]="#00bfff"
+theme[download_mid]="#29d3ff"
+theme[download_end]="#6be4ff"
+
+# Upload graph colors (Watchmen Gold -> Watchmen Yellow -> Bright Yellow)
+theme[upload_start]="#f5d000"
+theme[upload_mid]="#ffe600"
+theme[upload_end]="#fff04d"
+
+# Process box color gradient
+theme[process_start]="#00bfff"
+theme[process_mid]="#ffe600"
+theme[process_end]="#e01a22"
+
+# Graph gradient colors (CarbonOLED -> Panel Shadow -> Manhattan Blue -> Watchmen Yellow -> Blood Red)
+theme[gradient_color_0]="#000000"
+theme[gradient_color_1]="#0d0e12"
+theme[gradient_color_2]="#102838"
+theme[gradient_color_3]="#00bfff"
+theme[gradient_color_4]="#29d3ff"
+theme[gradient_color_5]="#f5d000"
+theme[gradient_color_6]="#ffe600"
+theme[gradient_color_7]="#c8102e"

@@ -1,0 +1,128 @@
+# The Manhattan Project (`the-manhattan-project`) — Omarchy 4.6 Shell Theme
+# Drives the Bar, Launcher (Walker), Menus, Notifications (Mako), Polkit, Lockscreen & OSD.
+# CarbonOLED Black (#050507 / #000000), Panel Shadow (#0d0e12), Crisp Off-White (#e6ebf0),
+# Dr. Manhattan Blue (#00bfff / #29d3ff) primary accent, Watchmen Yellow (#ffe600) secondary
+# accent, and Comedian Blood Red (#c8102e / #e01a22) reserved sparingly for urgent/errors.
+
+[bar]
+background       = "#050507"
+background-alpha = 0.96
+text             = "#e6ebf0"
+active           = "#00bfff"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(00bfffee) rgba(ffe600ee) 45deg"
+active-border-foreground = "rgba(00bfffee) rgba(29d3ffee) 45deg"
+
+[controls]
+normal-color        = "#e6ebf0"
+normal-fill-alpha   = 0.05
+normal-border       = "#1e2430"
+normal-border-width = 1
+normal-border-alpha = 0.88
+
+hover-cursor-color        = "#f4f8fc"
+hover-cursor-fill-alpha   = 0.11
+hover-cursor-border       = "#ffe600"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.85
+
+focus-color        = "#00bfff"
+focus-fill-alpha   = 0.14
+focus-border       = "#00bfff"
+focus-border-width = 1
+focus-border-alpha = 0.94
+
+selected-color        = "#102838"
+selected-fill-alpha   = 0.94
+selected-border       = "#00bfff"
+selected-border-width = 1
+selected-border-alpha = 0.92
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.52
+
+[popups]
+background       = "#050507"
+background-alpha = 0.97
+text             = "#e6ebf0"
+border           = "hyprland.active-border"
+border-alpha     = 0.96
+
+[tooltip]
+background       = "#000000"
+background-alpha = 0.98
+text             = "#f4f8fc"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 0.92
+
+[notifications]
+background       = "#0d0e12"
+background-alpha = 0.97
+text             = "#e6ebf0"
+border           = "hyprland.active-border"
+border-alpha     = 0.95
+countdown        = "#ffe600"
+
+[launcher]
+background                = "#050507"
+background-alpha          = 0.97
+text                      = "#e6ebf0"
+border                    = "hyprland.active-border"
+border-alpha              = 0.98
+scrim                     = "#000000"
+scrim-alpha               = 0.82
+selected-background       = "#102838"
+selected-background-alpha = 0.95
+selected-text             = "#ffe600"
+selected-border           = "#00bfff"
+selected-border-alpha     = 0.94
+
+[menu]
+background                = "#050507"
+background-alpha          = 0.97
+text                      = "#e6ebf0"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 0.95
+scrim                     = "#000000"
+scrim-alpha               = 0.82
+selected-background       = "#102838"
+selected-background-alpha = 0.95
+selected-text             = "#f4f8fc"
+selected-border           = "#ffe600"
+selected-border-alpha     = 0.90
+
+[polkit]
+background       = "#050507"
+background-alpha = 0.98
+text             = "#e6ebf0"
+text-error       = "#ff4550"
+border           = "hyprland.active-border"
+border-error     = "#c8102e"
+border-alpha     = 0.96
+scrim            = "#000000"
+scrim-alpha      = 0.86
+accent           = "#00bfff"
+
+[lock]
+background       = "#050507"
+background-alpha = 0.93
+text             = "#f4f8fc"
+placeholder      = "#7c8594"
+text-error       = "#ff4550"
+border           = "rgba(00bfffee) rgba(ffe600ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#c8102e"
+border-alpha     = 0.96
+selection        = "#00bfff"
+selection-alpha  = 0.36
+
+[image-picker]
+text                    = "#e6ebf0"
+selected-border         = "#ffe600"
+selected-border-alpha   = 1.0
+unselected-border       = "#1e2430"
+unselected-border-alpha = 0.85

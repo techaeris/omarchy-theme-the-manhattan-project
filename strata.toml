@@ -1,0 +1,21 @@
+# The Manhattan Project — Custom Strata File Manager Dark Palette
+# CarbonOLED Black (#050507), Dr. Manhattan Blue (#00bfff), Watchmen Yellow (#ffe600),
+# and sparse Comedian Blood Red (#c8102e) for destructive actions.
+
+[[themes]]
+id = "the-manhattan-project"
+name = "The Manhattan Project"
+background = "#050507"
+surface = "#0d0e12"
+text = "#e6ebf0"
+accent = "#00bfff"
+danger = "#e01a22"
+muted = "#161a24"
+highlight = "#102838"
+border = "#1e2430"
+dim_text = "#7c8594"
+syntax_keyword = "#ffe600"
+syntax_string = "#34d399"
+syntax_constant = "#29d3ff"
+syntax_type = "#00bfff"
+syntax_preprocessor = "#a855f7"
