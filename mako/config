@@ -1,0 +1,53 @@
+# The Manhattan Project — Mako Notification Theme
+# Surface (#0D0E12), Base (#050507), Foreground (#E6EBF0),
+# Border (#1A1F2B), Muted (#7C8594), Accent (#00BFFF / #FF4550)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#0D0E12EE
+text-color=#E6EBF0
+border-size=1
+border-color=#00BFFF
+border-radius=0
+progress-color=over #00BFFF44
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#0D0E12E6
+text-color=#7C8594
+border-color=#1A1F2B
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#0D0E12EE
+text-color=#E6EBF0
+border-color=#00BFFF
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#050507F5
+text-color=#E6EBF0
+border-color=#FF4550
+border-size=3
+default-timeout=0
+ignore-timeout=1

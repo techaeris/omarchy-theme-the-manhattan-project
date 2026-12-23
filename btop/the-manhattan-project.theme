@@ -1,0 +1,87 @@
+# The Manhattan Project — btop Telemetry Theme
+# Base (#050507 / #0D0E12), Frame (#1A1F2B), Foreground (#E6EBF0),
+# Muted (#7C8594) -> Foreground (#E6EBF0) -> Accent (#00BFFF / #FF4550) gradients.
+
+# Main background
+theme[main_bg]="#050507"
+
+# Main text color
+theme[main_fg]="#E6EBF0"
+
+# Title color for boxes
+theme[title]="#E6EBF0"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#00BFFF"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#102838"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#F4F8FC"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7C8594"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#E6EBF0"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0D0E12"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#FF4550"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#1A1F2B"
+theme[mem_box]="#1A1F2B"
+theme[net_box]="#1A1F2B"
+theme[proc_box]="#1A1F2B"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1A1F2B"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#7C8594"
+theme[temp_mid]="#E6EBF0"
+theme[temp_end]="#FF4550"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#7C8594"
+theme[cpu_mid]="#E6EBF0"
+theme[cpu_end]="#00BFFF"
+
+# Mem/Disk free meter
+theme[free_start]="#1A1F2B"
+theme[free_mid]="#7C8594"
+theme[free_end]="#E6EBF0"
+
+# Mem/Disk cached meter
+theme[cached_start]="#7C8594"
+theme[cached_mid]="#E6EBF0"
+theme[cached_end]="#00BFFF"
+
+# Mem/Disk available meter
+theme[available_start]="#7C8594"
+theme[available_mid]="#E6EBF0"
+theme[available_end]="#00BFFF"
+
+# Mem/Disk used meter
+theme[used_start]="#7C8594"
+theme[used_mid]="#E6EBF0"
+theme[used_end]="#FF4550"
+
+# Download graph colors
+theme[download_start]="#7C8594"
+theme[download_mid]="#E6EBF0"
+theme[download_end]="#00BFFF"
+
+# Upload graph colors
+theme[upload_start]="#7C8594"
+theme[upload_mid]="#E6EBF0"
+theme[upload_end]="#FF4550"
+
+# Process box color gradient
+theme[process_start]="#7C8594"
+theme[process_mid]="#E6EBF0"
+theme[process_end]="#00BFFF"
